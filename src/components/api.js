@@ -1,0 +1,1 @@
+export const host = 'https://backend-empi.onrender.com/expense'
